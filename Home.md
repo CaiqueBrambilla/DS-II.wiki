@@ -1,5 +1,8 @@
 Arthur Nakaya - 42111201
+
 Caique Brambilla - 42139600
+  Trabalhando como Analista de TI Jr. atualmente. Trabalhei por 2 anos no ramo da consultoria de um ERP de construção civil.
+
 Leonardo Fernandes - 31941397
 
 
