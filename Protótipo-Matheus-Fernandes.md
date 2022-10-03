@@ -2,4 +2,5 @@ Protótipo no figma de Agendamento
 https://www.figma.com/file/n3HDm1fspowX2zERijzwuR/Untitled?node-id=0%3A1
 
 Casos de Uso do Agendamento
-[Casos de Uso Fast Tatoo.zip](https://github.com/CaiqueBrambilla/DS-II/files/9591032/Casos.de.Uso.Fast.Tatoo.zip)
+[Casos de Uso Fast Tatoo.zip](https://github.com/CaiqueBrambilla/DS-II/files/9694183/Casos.de.Uso.Fast.Tatoo.zip)
+
