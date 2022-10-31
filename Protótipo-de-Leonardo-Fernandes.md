@@ -4,4 +4,5 @@ Protótipo figma estilos https://www.figma.com/file/EKWIBOFu3A5RG5ETqgt2DU/Untit
 
 
 [Caso de uso estilo.docx](https://github.com/CaiqueBrambilla/DS-II/files/9592956/Caso.de.uso.estilo.docx)
+
 [diagrama de sequencia.pdf](https://github.com/CaiqueBrambilla/DS-II/files/9897342/diagrama.de.sequencia.pdf)
