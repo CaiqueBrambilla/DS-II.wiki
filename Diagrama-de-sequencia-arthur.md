@@ -1,2 +1,3 @@
 diagrama de sequencia arthur nakaya -
-[diagrama de seq.zip](https://github.com/CaiqueBrambilla/DS-II/files/9896874/diagrama.de.seq.zip)
+
+[Caso de uso pagamento.zip](https://github.com/CaiqueBrambilla/DS-II/files/9924223/Caso.de.uso.pagamento.zip)
