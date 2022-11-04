@@ -4,4 +4,4 @@ Casos de Uso Contratar tatuador:
 [Casos_de_uso2.0.pdf](https://github.com/CaiqueBrambilla/DS-II/files/9897471/Casos_de_uso2.0.pdf)
 
 Diagrama de Sequência: 
-[diagrama_sequencia.pdf](https://github.com/CaiqueBrambilla/DS-II/files/9940373/diagrama_sequencia.pdf)
+[diagrama_sequencia2.pdf](https://github.com/CaiqueBrambilla/DS-II/files/9941615/diagrama_sequencia2.pdf)
