@@ -6,3 +6,6 @@ Casos de Uso Contratar tatuador:
 
 Diagrama de Sequência: 
 [diagrama_sequencia2.pdf](https://github.com/CaiqueBrambilla/DS-II/files/9941615/diagrama_sequencia2.pdf)
+
+Diagrama de Domínio de Projeto: 
+[Domproj.pdf](https://github.com/CaiqueBrambilla/DS-II/files/9947129/Domproj.pdf)
