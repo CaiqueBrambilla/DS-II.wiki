@@ -6,8 +6,7 @@ Casos de Uso do Agendamento
 
 
 Diagrama de Sequencia 
-[Diagrama de Sequesncia.pdf](https://github.com/CaiqueBrambilla/DS-II/files/10059581/Diagrama.de.Sequesncia.pdf)
-
+[Diagrama de Sequencia.pdf](https://github.com/CaiqueBrambilla/DS-II/files/10099271/Diagrama.de.Sequencia.pdf)
 
 
 Diagrama de Projeto
