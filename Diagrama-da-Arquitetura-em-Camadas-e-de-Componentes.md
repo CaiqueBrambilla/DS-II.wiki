@@ -1,3 +1,3 @@
 Diagrama da Arquitetura em Camadas e de Componentes: 
 
-[arquitetura em camadas.pdf](https://github.com/CaiqueBrambilla/DS-II/files/10099580/arquitetura.em.camadas.pdf)
+![image](https://user-images.githubusercontent.com/105173321/205751784-2a7dc39f-180e-4d13-9898-db5bfb68d453.png)
