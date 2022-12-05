@@ -1,2 +1,3 @@
 Diagrama de Classe de Projeto: 
-[Domproj.pdf](https://github.com/CaiqueBrambilla/DS-II/files/9980875/Domproj.pdf)
+
+![DomProj2](https://user-images.githubusercontent.com/100812471/205667259-4341ea7d-9fbe-4e50-80ee-edeebb40345a.jpg)
